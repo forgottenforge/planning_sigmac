@@ -1,0 +1,23 @@
+{
+  "world": "ACL_office.world",
+  "start": [
+    0.0,
+    -8.0
+  ],
+  "goal": [
+    10.0,
+    -24.0
+  ],
+  "res": 0.1,
+  "smax": 1.2,
+  "n_sigma": 50,
+  "n_null": 50,
+  "kappa_real": 3.815,
+  "sigma_c_real": 0.22,
+  "kappa_null_mean": 3.332,
+  "kappa_null_p95": 8.925,
+  "kappa_null_max": 11.371,
+  "n_null_connected": 34,
+  "p_all_nulls_ge_real": 0.38,
+  "p_connected_nulls_ge_real": 0.5588235294117647
+}

@@ -1,0 +1,31 @@
+{
+  "world": "ACL_office.world",
+  "start": [
+    0.0,
+    -8.0
+  ],
+  "goal": [
+    10.0,
+    -24.0
+  ],
+  "res": 0.1,
+  "decomp_surrogate_scale_c_min0_m": 0.1,
+  "scales_visible_to_decomp_on_P0_m": [
+    0.1
+  ],
+  "predicted_first_switch_sigma": 0.1,
+  "chi_route_switch_sigmas": [
+    0.1,
+    0.14,
+    0.2,
+    0.285,
+    0.365
+  ],
+  "closure_sigma": 0.398,
+  "L0_m": 24.31,
+  "L_last_finite_m": 27.69,
+  "min_clearance_of_rerouted_path_m": 0.4,
+  "mean_route_shift_P0_to_last_m": 0.49,
+  "n_route_switches": 5,
+  "note": "P0's whole clearance profile has only ~0.10 m minima, so a DecompROS2 SFC anchored to P0 sees ONE scale. chi's later switches sit on WIDER gaps (path min-clearance climbs to 0.40 m) that P0 never uses -> decomp-blind. chi lists the full reroute schedule in one sweep."
+}
