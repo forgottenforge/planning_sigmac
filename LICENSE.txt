@@ -1,0 +1,27 @@
+# License Notice
+
+This software is licensed under a **dual-license model**:
+
+1. **For Open Source and Non-Commercial Use**
+   - Licensed under the **GNU Affero General Public License v3.0 (AGPL-3.0)**.
+   - You may use, modify, and distribute this software **provided that any derivative works are also licensed under the AGPL-3.0**.
+   - Full text: https://www.gnu.org/licenses/agpl-3.0.txt
+
+2. **For Commercial Use**
+   - Companies, organizations, and other commercial entities **must obtain a commercial license**.
+   - The commercial license allows proprietary use without the copyleft requirements of the AGPL.
+   - For commercial licensing inquiries: **nfo@forgottenforge.xyz**
+
+By using this software, you agree to these terms.
+
+---
+
+## Third-party note
+
+This repository computes χ(σ) on occupancy grids derived from the MIT-ACL
+**MIGHTY** world files (BSD-3-Clause, Copyright (c) 2024 Kota Kondo).
+The MIGHTY worlds are **not** redistributed here — they must be obtained
+separately (see README). The χ-on-grids code in this repository is the
+author's own work, AGPL-3.0 / commercial as above.
+
+Copyright (c) 2026 M. C. Wurm, nfo@forgottenforge.xyz, ForgottenForge.
